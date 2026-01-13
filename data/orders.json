@@ -1,0 +1,437 @@
+[
+  {
+    "userId": 1575594366,
+    "username": "No Username",
+    "orderDate": "2026-01-06T18:31:51.313Z",
+    "location": "Manti 3",
+    "phone": "998701263660",
+    "quantity": "Mantu 3 shtuk"
+  },
+  {
+    "userId": 1575594366,
+    "username": "No Username",
+    "orderDate": "2026-01-06T18:39:25.898Z",
+    "location": "Ffgdgcdgvdgd",
+    "phone": "998701263660",
+    "quantity": "Barak 3 ta"
+  },
+  {
+    "userId": 1575594366,
+    "username": "No Username",
+    "orderDate": "2026-01-06T18:43:55.727Z",
+    "location": "Lat: 39.638309, Long: 67.031896",
+    "phone": "998701263660",
+    "quantity": "Barak 3 ta"
+  },
+  {
+    "userId": 7096592799,
+    "username": "mmsae_55",
+    "orderDate": "2026-01-06T19:40:37.695Z",
+    "location": "X",
+    "phone": "998915227407",
+    "quantity": "Ksk"
+  },
+  {
+    "userId": 7096592799,
+    "username": "mmsae_55",
+    "orderDate": "2026-01-06T19:41:33.879Z",
+    "location": "Jj",
+    "phone": "998915227407",
+    "quantity": "J"
+  },
+  {
+    "userId": 7096592799,
+    "username": "mmsae_55",
+    "orderDate": "2026-01-06T19:42:08.190Z",
+    "location": "M",
+    "phone": "998915227407"
+  },
+  {
+    "userId": 7096592799,
+    "username": "mmsae_55",
+    "orderDate": "2026-01-06T19:41:34.270Z",
+    "phone": "998915227407",
+    "quantity": "B"
+  },
+  {
+    "userId": 999,
+    "username": "testuser",
+    "orderDate": "2026-01-06T20:00:17.854Z",
+    "total": 60000,
+    "currency": "сум",
+    "location": "My House",
+    "phone": "+998901234567",
+    "items": [
+      {
+        "id": "barak",
+        "name": "Barak 0.5",
+        "price": 30000,
+        "currency": "сум"
+      },
+      {
+        "id": "barak",
+        "name": "Barak 0.5",
+        "price": 30000,
+        "currency": "сум"
+      }
+    ]
+  },
+  {
+    "userId": 453679511,
+    "username": "macher_52",
+    "orderDate": "2026-01-07T13:29:16.570Z",
+    "total": 214000,
+    "currency": "сум",
+    "location": "Hgjg",
+    "phone": "998915221945",
+    "items": [
+      {
+        "id": "barak",
+        "name": "Barak 0.5",
+        "price": 30000,
+        "currency": "сум"
+      },
+      {
+        "id": "Lagman",
+        "name": "Lagman_1kg",
+        "price": 19000,
+        "currency": "сум"
+      },
+      {
+        "id": "kotlet",
+        "name": " Kotlet_1kg",
+        "price": 70000,
+        "currency": "сум"
+      },
+      {
+        "id": "Galupsi",
+        "name": "Galupsi_0.5kg",
+        "price": 35000,
+        "currency": "сум"
+      },
+      {
+        "id": "Frikadelki",
+        "name": "Frikadelki_1kg",
+        "price": 60000,
+        "currency": "сум"
+      }
+    ]
+  },
+  {
+    "userId": 7096592799,
+    "username": "mmsae_55",
+    "orderDate": "2026-01-07T13:39:33.338Z",
+    "total": 137000,
+    "currency": "сум",
+    "customerName": "Ал каср",
+    "shopName": "Али шоп",
+    "phone": "998915227407",
+    "location": "Томи",
+    "items": [
+      {
+        "id": "barak",
+        "name": "Barak 0.5",
+        "price": 30000,
+        "currency": "сум"
+      },
+      {
+        "id": "Lagman",
+        "name": "Lagman_1kg",
+        "price": 19000,
+        "currency": "сум"
+      },
+      {
+        "id": "kotlet",
+        "name": " Kotlet_1kg",
+        "price": 70000,
+        "currency": "сум"
+      },
+      {
+        "id": "Xamir",
+        "name": "Xamir_1kg",
+        "price": 18000,
+        "currency": "сум"
+      }
+    ]
+  },
+  {
+    "userId": 7096592799,
+    "username": "mmsae_55",
+    "orderDate": "2026-01-07T13:59:58.934Z",
+    "customerName": "M",
+    "shopName": "N",
+    "total": 70000,
+    "currency": "сум",
+    "phone": "998915227407",
+    "location": "Hhhh",
+    "items": [
+      {
+        "id": "kotlet",
+        "name": " Kotlet_1kg",
+        "price": 70000,
+        "currency": "сум"
+      }
+    ]
+  },
+  {
+    "userId": 453679511,
+    "username": "macher_52",
+    "orderDate": "2026-01-07T14:01:06.121Z",
+    "customerName": "Mahchehra",
+    "shopName": "Orzu shashlik",
+    "total": 125000,
+    "currency": "сум",
+    "phone": "998915221945",
+    "location": "Chumchuqli",
+    "items": [
+      {
+        "id": "barak",
+        "name": "Barak 0.5",
+        "price": 30000,
+        "currency": "сум"
+      },
+      {
+        "id": "Frikadelki",
+        "name": "Frikadelki_1kg",
+        "price": 60000,
+        "currency": "сум"
+      },
+      {
+        "id": "Galupsi",
+        "name": "Galupsi_0.5kg",
+        "price": 35000,
+        "currency": "сум"
+      }
+    ]
+  },
+  {
+    "userId": 7096592799,
+    "username": "mmsae_55",
+    "orderDate": "2026-01-07T14:13:00.978Z",
+    "customerName": "fsgfsg",
+    "shopName": "orzu",
+    "total": 154000,
+    "currency": "сум",
+    "phone": "+998915227407",
+    "location": "cmhfhxxfh",
+    "items": [
+      {
+        "id": "barak",
+        "name": "Barak 0.5",
+        "price": 30000,
+        "currency": "сум"
+      },
+      {
+        "id": "kotlet",
+        "name": " Kotlet_1kg",
+        "price": 70000,
+        "currency": "сум"
+      },
+      {
+        "id": "Galupsi",
+        "name": "Galupsi_0.5kg",
+        "price": 35000,
+        "currency": "сум"
+      },
+      {
+        "id": "Lagman",
+        "name": "Lagman_1kg",
+        "price": 19000,
+        "currency": "сум"
+      }
+    ]
+  },
+  {
+    "userId": 1575594366,
+    "username": "No Username",
+    "orderDate": "2026-01-07T14:26:01.719Z",
+    "customerName": "M",
+    "shopName": "M",
+    "total": 95000,
+    "currency": "сум",
+    "phone": "998701263660",
+    "location": "Nnn",
+    "items": [
+      {
+        "id": "Lagman",
+        "name": "Lagman 1kg",
+        "price": 19000,
+        "currency": "сум"
+      },
+      {
+        "id": "Lagman",
+        "name": "Lagman 1kg",
+        "price": 19000,
+        "currency": "сум"
+      },
+      {
+        "id": "Lagman",
+        "name": "Lagman 1kg",
+        "price": 19000,
+        "currency": "сум"
+      },
+      {
+        "id": "Lagman",
+        "name": "Lagman 1kg",
+        "price": 19000,
+        "currency": "сум"
+      },
+      {
+        "id": "Lagman",
+        "name": "Lagman 1kg",
+        "price": 19000,
+        "currency": "сум"
+      }
+    ]
+  },
+  {
+    "userId": 1575594366,
+    "username": "No Username",
+    "orderDate": "2026-01-07T14:33:30.303Z",
+    "customerName": "N",
+    "shopName": "N",
+    "total": 124000,
+    "currency": "сум",
+    "phone": "998701263660",
+    "location": "Bbn",
+    "items": [
+      {
+        "id": "Kotlet",
+        "name": "Kotlet 1kg",
+        "price": 70000,
+        "currency": "сум"
+      },
+      {
+        "id": "Galupsi",
+        "name": "Galupsi 0.5kg",
+        "price": 35000,
+        "currency": "сум"
+      },
+      {
+        "id": "Lagman",
+        "name": "Lagman 1kg",
+        "price": 19000,
+        "currency": "сум"
+      }
+    ]
+  },
+  {
+    "userId": 1575594366,
+    "username": "No Username",
+    "orderDate": "2026-01-07T14:36:31.786Z",
+    "customerName": "H",
+    "shopName": "J",
+    "total": 60000,
+    "currency": "сум",
+    "phone": "998701263660",
+    "location": "G",
+    "items": [
+      {
+        "id": "Frikadelki",
+        "name": "Frikadelki 1kg",
+        "price": 60000,
+        "currency": "сум"
+      }
+    ]
+  },
+  {
+    "userId": 1575594366,
+    "username": "No Username",
+    "orderDate": "2026-01-07T14:38:22.628Z",
+    "customerName": "G",
+    "shopName": "J",
+    "total": 60000,
+    "currency": "сум",
+    "phone": "998701263660",
+    "location": "J",
+    "items": [
+      {
+        "id": "Frikadelki",
+        "name": "Frikadelki 1kg",
+        "price": 60000,
+        "currency": "сум"
+      }
+    ]
+  },
+  {
+    "userId": 453679511,
+    "username": "macher_52",
+    "orderDate": "2026-01-07T14:40:30.863Z",
+    "customerName": "F",
+    "shopName": "F",
+    "total": 70000,
+    "currency": "сум",
+    "phone": "998915221945",
+    "location": "Ми",
+    "items": [
+      {
+        "id": "Kotlet",
+        "name": "Kotlet 1kg",
+        "price": 70000,
+        "currency": "сум"
+      }
+    ]
+  },
+  {
+    "userId": 1575594366,
+    "username": "No Username",
+    "orderDate": "2026-01-07T16:22:11.378Z",
+    "customerName": "Ю",
+    "shopName": "Д",
+    "total": 60000,
+    "currency": "сум",
+    "phone": "998701263660",
+    "location": "Л",
+    "items": [
+      {
+        "id": "Frikadelki",
+        "name": "Frikadelki 1kg",
+        "price": 60000,
+        "currency": "сум"
+      }
+    ]
+  },
+  {
+    "userId": 1575594366,
+    "username": "No Username",
+    "orderDate": "2026-01-07T17:43:45.897Z",
+    "customerName": "Ооон",
+    "shopName": "Мыло",
+    "total": 208000,
+    "currency": "сум",
+    "phone": "998701263660",
+    "location": "Didgdf",
+    "items": [
+      {
+        "id": "barak",
+        "name": "Barak 0.5",
+        "price": 30000,
+        "currency": "сум"
+      },
+      {
+        "id": "barak",
+        "name": "Barak 0.5",
+        "price": 30000,
+        "currency": "сум"
+      },
+      {
+        "id": "Xamir",
+        "name": "Xamir 1kg",
+        "price": 18000,
+        "currency": "сум"
+      },
+      {
+        "id": "Kotlet",
+        "name": "Kotlet 1kg",
+        "price": 70000,
+        "currency": "сум"
+      },
+      {
+        "id": "Frikadelki",
+        "name": "Frikadelki 1kg",
+        "price": 60000,
+        "currency": "сум"
+      }
+    ]
+  }
+]
